@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Harshit",
+    "userId": 1,
+    "phonenumber": "9415093948",
+    "isPrePaid": true
+  },
+  {
+    "name": "Puja",
+    "userId": 2,
+    "phonenumber": "9451280412",
+    "isPrePaid": false
+  }
+]
